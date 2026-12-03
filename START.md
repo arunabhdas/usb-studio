@@ -17,8 +17,14 @@ Use Rust, Tauri 2, Svelte, TypeScript, and Vite. Target Ubuntu 24.04 LTS
 Desktop on x86-64 for the first release. The USB drives it creates should
 target x86-64 PCs with UEFI firmware.
 
+The laptop currently runs Ubuntu 18.04 LTS. Build and test USBStudio on
+Ubuntu 24.04 LTS Desktop. Check the host version before installing
+dependencies. If the current environment is still 18.04, provide setup
+instructions for a 24.04 desktop VM with USB passthrough. Leave any host
+OS upgrade to me.
+
 Check the actual host version and architecture first. If the machine is
-literally running Ubuntu 10.04 LTS, explain how to set up a supported Ubuntu
+literally running Ubuntu 18.04 LTS, explain how to set up a supported Ubuntu
 24.04 development environment before proceeding. Do not attempt to upgrade
 the host OS.
 
